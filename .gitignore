@@ -1,0 +1,4 @@
+# macOS Finder-Metadaten – in allen Verzeichnissen ignorieren
+.DS_Store
+**/.DS_Store
+
